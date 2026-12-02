@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-01 08:11+0000\n"
+"POT-Creation-Date: 2026-12-02 10:25+0000\n"
 "PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: \"Jorgen Dahl, NU1T\" <sm6srw@arrl.net>\n"
 "Language-Team: Swedish <https://translate.wavelog.org/projects/wavelog/main-"
@@ -10170,6 +10170,7 @@ msgid "View a map of worked / confirmed WAB squares"
 msgstr "Visa en karta över aktiverade / bekräftade WAB-rutor"
 
 #: application/views/awards/wab/index.php:43
+#: application/views/awards/wab/index.php:209
 msgid "WAB square"
 msgstr "WAB-ruta"
 
@@ -11625,8 +11626,8 @@ msgid "Spotter CQ Zone"
 msgstr "Spotter CQ-zon"
 
 #: application/views/bandmap/list.php:579
-msgid "Search spots..."
-msgstr "Sök spottar..."
+msgid "Search spots... (| = OR)"
+msgstr ""
 
 #: application/views/bandmap/list.php:592
 msgid "Note: Map shows DXCC entity locations, not actual spot locations"
@@ -25682,6 +25683,9 @@ msgstr "Clublog Loggsökning"
 #: src/QSLManager/QSO.php:921
 msgid "LoTW User. Last upload was "
 msgstr "LoTW-användare. Senaste uppladdningen var "
+
+#~ msgid "Search spots..."
+#~ msgstr "Sök spottar..."
 
 #~ msgid ""
 #~ "Search WWFF / POTA / SOTA / IOTA by name or reference — Enter searches "
