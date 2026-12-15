@@ -352,6 +352,16 @@ class cron extends CI_Controller {
 		return $htmlret;
 	}
 
+	/**
+	 * Triggers a single cronjob through its local HTTP endpoint and waits for it to finish.
+	 *
+	 * A cache lock prevents overlapping runs of the same job; it is renewed every 30s while
+	 * the job runs and removed afterwards. The request is aborted after 3h in total, so a
+	 * hanging job can neither block the runner nor the lock forever.
+	 *
+	 * @param object $cron Cronjob row, needs at least ->id and ->function
+	 * @return array Result with the keys success, locked, response, error and url
+	 */
 	private function triggerCron($cron) {
 		$this->load->helper('cronauth');
 		$cron_token = cronauth_token();
@@ -388,6 +398,7 @@ class cron extends CI_Controller {
 		}
 		curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 		curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 15);
+		curl_setopt($ch, CURLOPT_TIMEOUT, 3 * 60 * 60);
 
 		$last_renew = time();
 		curl_setopt($ch, CURLOPT_NOPROGRESS, false);
