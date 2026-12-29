@@ -12,9 +12,9 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-28 12:34+0000\n"
-"PO-Revision-Date: 2026-12-23 11:55+0000\n"
-"Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
+"POT-Creation-Date: 2026-12-29 09:55+0000\n"
+"PO-Revision-Date: 2026-12-29 09:17+0000\n"
+"Last-Translator: \"S.NAKAO(JG3HLX)\" <hlx.nakao@gmail.com>\n"
 "Language-Team: Japanese <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ja/>\n"
 "Language: ja\n"
@@ -614,7 +614,7 @@ msgstr "DXCC"
 #: application/controllers/Awards.php:363
 #: application/views/interface_assets/header.php:208
 msgid "DX Marathon"
-msgstr ""
+msgstr "DXマラソン"
 
 #: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
@@ -4651,7 +4651,7 @@ msgstr ""
 "キャッシュされたコールブックセッションキーの読み取り中に一般的なエラーが発生"
 "しました。"
 
-#: application/libraries/Callbook.php:282
+#: application/libraries/Callbook.php:285
 msgid "QRZCQ Error"
 msgstr "QRZCQ エラー"
 
@@ -5141,7 +5141,7 @@ msgstr "クラブ会員 ADIF"
 
 #: application/models/Club_model.php:14
 msgid "Club QSL Manager"
-msgstr ""
+msgstr "クラブQSLマネージャー"
 
 #: application/models/Club_model.php:15
 msgid "Club Member"
@@ -9217,13 +9217,15 @@ msgstr "モードデータがありません。"
 
 #: application/views/awards/dxmarathon/index.php:3
 msgid "CQ DX Marathon"
-msgstr ""
+msgstr "CQ DXマラソン"
 
 #: application/views/awards/dxmarathon/index.php:4
 msgid ""
 "The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
 "and ending at 23:59 UTC December 31."
 msgstr ""
+"CQ DXマラソンは、1月1日00:00 UTCに開始し、12月31日23:59 UTCに終了する、1年間"
+"にわたるイベントです。"
 
 #: application/views/awards/dxmarathon/index.php:5
 msgid ""
@@ -9233,17 +9235,25 @@ msgid ""
 "Italy Islands, Bear Island and Shetland Islands, which are identified by the "
 "REGION tag, otherwise by callsign, prefix or IOTA reference."
 msgstr ""
+"国ごとに1ポイント、交信したCQゾーンごとに1ポイントが加算されます 年間を通して"
+"交信した 。国リストはCQ DX国リストに準拠しており、DXCCエンティティに加え、WAE"
+"地域である国連ウィーン、ヨーロッパ・トルコ、シチリア、アフリカ・イタリア諸"
+"島、ベア島、シェトランド諸島が含まれます。これらの地域はREGIONタグで識別さ"
+"れ、それ以外の場合はコールサイン、プレフィックス、またはIOTA参照で識別されま"
+"す。"
 
 #: application/views/awards/dxmarathon/index.php:6
 msgid ""
 "Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
 "eligible, satellite contacts do not count. QSL confirmation is not required."
 msgstr ""
+"160m～6mバンド（60mバンドおよびWARCバンドを含む）での交信のみが対象となり、衛"
+"星通信は対象外です。QSLカードの確認は不要です。"
 
 #: application/views/awards/dxmarathon/index.php:7
 #, php-format
 msgid "For more information, please visit: %s"
-msgstr ""
+msgstr "詳細については、以下をご覧ください。 %s"
 
 #: application/views/awards/dxmarathon/index.php:42
 #: application/views/statistics/index.php:32
@@ -9312,7 +9322,7 @@ msgstr "ADIFをエクスポート"
 
 #: application/views/awards/dxmarathon/index.php:92
 msgid "Countries"
-msgstr ""
+msgstr "国々"
 
 #: application/views/awards/dxmarathon/index.php:93
 #: application/views/azimuthal/index.php:48
@@ -9321,15 +9331,15 @@ msgstr "CQゾーン"
 
 #: application/views/awards/dxmarathon/index.php:94
 msgid "Score"
-msgstr ""
+msgstr "スコア"
 
 #: application/views/awards/dxmarathon/index.php:108
 msgid "CQ zones worked"
-msgstr ""
+msgstr "CQゾーン 交信済み"
 
 #: application/views/awards/dxmarathon/index.php:158
 msgid "Countries worked"
-msgstr ""
+msgstr "交信済(国・地域)数"
 
 #: application/views/awards/dxmarathon/index.php:163
 #: application/views/bandmap/list.php:570
@@ -12295,6 +12305,8 @@ msgid ""
 "%s has the same rights as %s, and may additionally set QSL Sent / Received "
 "on all QSOs of this clubstation and manage its OQRS requests."
 msgstr ""
+"%s は %s と同じ権限を持ち、さらにこのクラブ局のすべてのQSOについて「QSL送信済"
+"み／受信済み」を設定したり、OQRSのリクエストを管理したりすることができます。"
 
 #: application/views/club/permissions.php:25
 msgid "See available Permissions"
@@ -16456,101 +16468,101 @@ msgstr "グリッドスクエアが定義された QSO のみがエクスポー�
 
 #: application/views/dxcalendar/index.php:9
 msgid "No DXpeditions found"
-msgstr ""
+msgstr "DXペディションは見つかりませんでした"
 
 #: application/views/dxcalendar/index.php:43
 #: application/views/dxcalendar/index.php:90
 #: application/views/dxcalendar/index.php:141
 msgid "On air now"
-msgstr ""
+msgstr "現在運用中です"
 
 #: application/views/dxcalendar/index.php:47
 msgid "Active DXpeditions today"
-msgstr ""
+msgstr "現在進行中のDXペディション"
 
 #: application/views/dxcalendar/index.php:54
 #: application/views/dxcalendar/index.php:91
 msgid "Needed DXCC"
-msgstr ""
+msgstr "必要なDXCC"
 
 #: application/views/dxcalendar/index.php:58
 msgid "Not worked in active logbook"
-msgstr ""
+msgstr "ログブックに交信記録が無い"
 
 #: application/views/dxcalendar/index.php:65
 msgid "Worked, unconfirmed"
-msgstr ""
+msgstr "交信済み（未照合）"
 
 #: application/views/dxcalendar/index.php:69
 msgid "Entities needing confirmation"
-msgstr ""
+msgstr "確認が必要なエンティティ"
 
 #: application/views/dxcalendar/index.php:76
 msgid "Total upcoming"
-msgstr ""
+msgstr "今後の合計"
 
 #: application/views/dxcalendar/index.php:80
 #, php-format
 msgid "%d needed IOTA refs"
-msgstr ""
+msgstr "：%d 必要なIOTA参照数"
 
 #: application/views/dxcalendar/index.php:92
 #: application/views/dxcalendar/index.php:182
 msgid "Unconfirmed"
-msgstr ""
+msgstr "未確認"
 
 #: application/views/dxcalendar/index.php:93
 msgid "Needed IOTA"
-msgstr ""
+msgstr "IOTAが必要"
 
 #: application/views/dxcalendar/index.php:99
 msgid "Search callsign, DXCC, IOTA …"
-msgstr ""
+msgstr "コールサイン、DXCC、IOTAなどを検索…"
 
 #: application/views/dxcalendar/index.php:103
 #, php-format
 msgid "%d shown"
-msgstr ""
+msgstr "%d 表示"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Ended"
-msgstr ""
+msgstr "終了しました"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Upcoming"
-msgstr ""
+msgstr "近日公開"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked"
-msgstr ""
+msgstr "交信済みのコールサイン"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked and confirmed"
-msgstr ""
+msgstr "コンファーム済みのコールサイン"
 
 #: application/views/dxcalendar/index.php:168
 msgid "Search in logbook"
-msgstr ""
+msgstr "ログブック検索"
 
 #: application/views/dxcalendar/index.php:169
 msgid "External info"
-msgstr ""
+msgstr "外部情報"
 
 #: application/views/dxcalendar/index.php:178
 msgid "DXCC confirmed"
-msgstr ""
+msgstr "DXCCコンファーム済み"
 
 #: application/views/dxcalendar/index.php:182
 msgid "DXCC worked, not confirmed"
-msgstr ""
+msgstr "DXCCは 交信は完了した が、未コンファーム"
 
 #: application/views/dxcalendar/index.php:186
 msgid "DXCC not worked in active logbook"
-msgstr ""
+msgstr "DXCC 未交信 （ログが無い）"
 
 #: application/views/dxcalendar/index.php:205
 msgid "Island reference not worked in active logbook"
-msgstr ""
+msgstr "アイランド番号とは未交信（ログに無い）"
 
 #: application/views/dxcalendar/index.php:209
 #: application/views/station_profile/create.php:201
@@ -16560,7 +16572,7 @@ msgstr "IOTAワールドウェブサイト"
 
 #: application/views/dxcalendar/index.php:235
 msgid "No matching DXpeditions"
-msgstr ""
+msgstr "一致するDXペディションが無い"
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
