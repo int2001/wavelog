@@ -8,8 +8,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 18:03+0000\n"
-"PO-Revision-Date: 2027-01-01 17:06+0000\n"
+"POT-Creation-Date: 2027-01-01 19:07+0000\n"
+"PO-Revision-Date: 2027-01-01 18:00+0000\n"
 "Last-Translator: Andreas Kristiansen <andreask1979@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://translate.wavelog.org/projects/"
 "wavelog/main-translation/nb/>\n"
@@ -2210,17 +2210,17 @@ msgstr "Opprett papirtype"
 #: application/controllers/Labels.php:118
 #: application/controllers/Labels.php:599
 msgid "Paper Name"
-msgstr ""
+msgstr "Papirnavn"
 
 #: application/controllers/Labels.php:119
 #: application/controllers/Labels.php:600
 msgid "Paper Width"
-msgstr ""
+msgstr "Papirbredde"
 
 #: application/controllers/Labels.php:120
 #: application/controllers/Labels.php:601
 msgid "Paper Height"
-msgstr ""
+msgstr "Papirhøyde"
 
 #: application/controllers/Labels.php:131
 #: application/controllers/Labels.php:609
@@ -2228,16 +2228,18 @@ msgid ""
 "Your paper could not be saved. Remember that it can't have the same name as "
 "existing paper types."
 msgstr ""
+"Papirtypen kunne ikke lagres. Husk at den ikke kan ha samme navn som en "
+"eksisterende papirtype."
 
 #: application/controllers/Labels.php:144
 #: application/controllers/Qslpostcard.php:290
 msgid "No QSOs were selected"
-msgstr ""
+msgstr "Ingen QSO-er ble valgt"
 
 #: application/controllers/Labels.php:230
 #: application/controllers/Labels.php:366
 msgid "0 QSOs found for print!"
-msgstr ""
+msgstr "0 QSO-er funnet for utskrift!"
 
 #: application/controllers/Labels.php:237
 #: application/controllers/Labels.php:244
@@ -2247,46 +2249,50 @@ msgid ""
 "Something went wrong! The label could not be generated. Check label size and "
 "font size."
 msgstr ""
+"Noe gikk galt! Etiketten kunne ikke genereres. Kontroller etikettstørrelsen "
+"og skriftstørrelsen."
 
 #: application/controllers/Labels.php:325
 #: application/controllers/Labels.php:328
 msgid "You need to create a label and set it to be used for print."
-msgstr ""
+msgstr "Du må opprette en etikett og velge at den skal brukes til utskrift."
 
 #: application/controllers/Labels.php:523
 msgid "Edit Label"
-msgstr ""
+msgstr "Rediger etikett"
 
 #: application/controllers/Labels.php:552
 msgid "Label was saved."
-msgstr ""
+msgstr "Etiketten ble lagret."
 
 #: application/controllers/Labels.php:560
 msgid "Label was deleted."
-msgstr ""
+msgstr "Etiketten ble slettet."
 
 #: application/controllers/Labels.php:588
 msgid "Edit Paper"
-msgstr ""
+msgstr "Rediger papirtype"
 
 #: application/controllers/Labels.php:613
 msgid "Paper was saved."
-msgstr ""
+msgstr "Papirtypen ble lagret."
 
 #: application/controllers/Labels.php:626
 msgid "Paper was deleted."
-msgstr ""
+msgstr "Papirtypen ble slettet."
 
 #: application/controllers/Logbook.php:38
 msgid ""
 "No logbooks were found. You need to define a logbook under Station Logbooks! "
 "Do it here:"
 msgstr ""
+"Ingen loggbøker ble funnet. Du må opprette en loggbok under "
+"Stasjonsloggbøker! Gjør det her:"
 
 #: application/controllers/Logbook.php:38
 #: application/views/stationsetup/stationsetup.php:31
 msgid "Station Logbooks"
-msgstr ""
+msgstr "Stasjonsloggbøker"
 
 #: application/controllers/Logbook.php:59
 #: application/views/interface_assets/header.php:120
@@ -3023,7 +3029,7 @@ msgstr "LoTW ADIF-informasjon"
 
 #: application/controllers/Lotw.php:682
 msgid "Downloaded LoTW report contains no matches."
-msgstr ""
+msgstr "Den nedlastede LoTW-rapporten inneholder ingen treff."
 
 #: application/controllers/Lotw.php:729 application/controllers/Lotw.php:1032
 msgid "You have not defined your ARRL LoTW credentials!"
@@ -3031,36 +3037,38 @@ msgstr "Du har ikke angitt ARRL LoTW-påloggingsopplysninger!"
 
 #: application/controllers/Lotw.php:737
 msgid "No QSOs in log. LoTW download skipped."
-msgstr ""
+msgstr "Ingen QSO-er i loggen. Nedlasting fra LoTW ble hoppet over."
 
 #: application/controllers/Lotw.php:756
 #, php-format
 msgid "LoTW download failed for user %s: %s (%s)."
-msgstr ""
+msgstr "LoTW-nedlasting mislyktes for brukeren %s: %s (%s)."
 
 #: application/controllers/Lotw.php:759
 #, php-format
 msgid "LoTW download failed for user %s: unexpected HTTP status %s."
-msgstr ""
+msgstr "LoTW-nedlasting mislyktes for brukeren %s: uventet HTTP-status %s."
 
 #: application/controllers/Lotw.php:763
 #, php-format
 msgid "LoTW download failed for user %s: Username/password incorrect"
-msgstr ""
+msgstr "LoTW-nedlasting mislyktes for brukeren %s: Brukernavn/passord er feil"
 
 #: application/controllers/Lotw.php:772
 #, php-format
 msgid "LoTW download hit a rate limit for user %s"
-msgstr ""
+msgstr "LoTW-nedlasting traff en forespørselsgrense for brukeren %s"
 
 #: application/controllers/Lotw.php:777
 #, php-format
 msgid "Downloaded LoTW report for user %s is invalid. Check your credentials."
 msgstr ""
+"Den nedlastede LoTW-rapporten for brukeren %s er ugyldig. Kontroller "
+"påloggingsopplysningene dine."
 
 #: application/controllers/Lotw.php:908
 msgid "No LoTW User details found to carry out matches."
-msgstr ""
+msgstr "Fant ingen LoTW-brukeropplysninger, så matching kan ikke utføres."
 
 #: application/controllers/Lotw.php:972
 msgid "Connection to LoTW failed."
@@ -3139,21 +3147,22 @@ msgstr "VUCC-lokatorrutedata er ikke tilgjengelig."
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Mest ettertraktede ruter (satellitt)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
 msgstr ""
+"Tabellen over mest ettertraktede ruter er tom. Oppdater tabellen først."
 
 #: application/controllers/Mostwantedgrids.php:75
 msgid "Could not fetch activations from gridmaster.fr"
-msgstr ""
+msgstr "Kunne ikke hente aktiveringer fra gridmaster.fr"
 
 #: application/controllers/Mostwantedgrids.php:78
 #: application/controllers/Mostwantedgrids.php:79
 #: application/views/interface_assets/footer.php:53
 msgid "Last Activations"
-msgstr ""
+msgstr "Siste aktiveringer"
 
 #: application/controllers/Notes.php:31
 #: application/views/dxcalendar/index.php:124
@@ -3315,70 +3324,70 @@ msgstr "Radioinnstillinger"
 
 #: application/controllers/Options.php:224
 msgid "Radio Timeout Warning changed to "
-msgstr ""
+msgstr "Tidsavbruddsadvarsel for radio endret til "
 
 #: application/controllers/Options.php:236
 #: application/controllers/Options.php:248
 #: application/views/email/oqrs_request.php:57
 #: application/views/options/tabs.php:17
 msgid "Email"
-msgstr ""
+msgstr "E-post"
 
 #: application/controllers/Options.php:306
 msgid "The settings were saved successfully."
-msgstr ""
+msgstr "Innstillingene ble lagret."
 
 #: application/controllers/Options.php:308
 msgid "Something went wrong with saving the settings. Try again."
-msgstr ""
+msgstr "Noe gikk galt under lagringen av innstillingene. Prøv igjen."
 
 #: application/controllers/Options.php:348
 #: application/controllers/Options.php:353
 msgid "Testmail failed. Something went wrong."
-msgstr ""
+msgstr "Test-e-posten mislyktes. Noe gikk galt."
 
 #: application/controllers/Options.php:350
 msgid "Testmail sent. Email settings seem to be correct."
-msgstr ""
+msgstr "Test e-post sendt. E-postinnstillingene ser ut til å være riktige."
 
 #: application/controllers/Options.php:362
 #: application/controllers/Options.php:382
 #: application/views/options/tabs.php:27
 msgid "Maptiles Server"
-msgstr ""
+msgstr "Kartfliseserver"
 
 #: application/controllers/Options.php:425
 msgid "Maptile Options saved!"
-msgstr ""
+msgstr "Alternativer for kartfliser lagret!"
 
 #: application/controllers/Options.php:427
 msgid "Maptile Options could not be saved!"
-msgstr ""
+msgstr "Alternativer for kartfliser kunne ikke lagres!"
 
 #: application/controllers/Options.php:438
 #: application/controllers/Options.php:449
 msgid "Version Info Settings"
-msgstr ""
+msgstr "Innstillinger for versjonsinformasjon"
 
 #: application/controllers/Options.php:455
 msgid "Version Info Header changed to"
-msgstr ""
+msgstr "Topptekst for versjonsinformasjon endret til"
 
 #: application/controllers/Options.php:459
 msgid "Version Info Mode changed to"
-msgstr ""
+msgstr "Modus for versjonsinformasjon endret til"
 
 #: application/controllers/Options.php:464
 msgid "Version Info Custom Text saved!"
-msgstr ""
+msgstr "Egendefinert tekst for versjonsinformasjon lagret!"
 
 #: application/controllers/Options.php:475
 msgid "Version Info will be shown to all users again"
-msgstr ""
+msgstr "Versjonsinformasjon vil vises til alle brukere igjen"
 
 #: application/controllers/Options.php:483
 msgid "Version Info will not be shown to any user"
-msgstr ""
+msgstr "Versjonsinformasjon vil ikke vises til noen brukere"
 
 #: application/controllers/Oqrs.php:39 application/controllers/Staticmap.php:20
 #: application/controllers/Staticmap.php:25
@@ -3397,12 +3406,12 @@ msgstr ""
 #: application/controllers/Visitor.php:634
 #: application/controllers/Widgets.php:67
 msgid "Unknown Public Page."
-msgstr ""
+msgstr "Ukjent offentlig side."
 
 #: application/controllers/Oqrs.php:51 application/controllers/Oqrs.php:60
 #: application/controllers/Oqrs.php:125 application/controllers/Oqrs.php:137
 msgid "Log Search & OQRS"
-msgstr ""
+msgstr "Loggsøk og OQRS"
 
 #: application/controllers/Oqrs.php:82
 msgid "Invalid Station ID"
@@ -3410,7 +3419,7 @@ msgstr "Ugyldig stasjons-ID"
 
 #: application/controllers/Oqrs.php:105
 msgid "Invalid station slug"
-msgstr ""
+msgstr "Ugyldig stasjonsalias"
 
 #: application/controllers/Oqrs.php:180
 #: application/views/interface_assets/header.php:586
@@ -3560,7 +3569,7 @@ msgstr "Ingen QSOs funnet for utskrift av postkort"
 
 #: application/controllers/Qslpostcard.php:277
 msgid "QSL Postcard Queue PDF failed: "
-msgstr ""
+msgstr "Oppretting av PDF for QSL-postkortkøen mislyktes: "
 
 #: application/controllers/Qslpostcard.php:294
 #: application/views/qslpostcard/printqueue_selected.php:2
@@ -3948,7 +3957,7 @@ msgstr "Rediger besøkendes nettsted"
 
 #: application/controllers/Stationsetup.php:263
 msgid "Error. Link is already in use!"
-msgstr ""
+msgstr "Feil. Lenken er allerede i bruk!"
 
 #: application/controllers/Stationsetup.php:304
 #: application/views/debug/index.php:920
@@ -3965,19 +3974,19 @@ msgstr ""
 #: application/views/stationsetup/stationsetup.php:108
 #: application/views/user/edit.php:574
 msgid "Disabled"
-msgstr ""
+msgstr "Deaktivert"
 
 #: application/controllers/Stationsetup.php:312
 #: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
-msgstr ""
+msgstr "Angi som aktiv loggbok"
 
 #: application/controllers/Stationsetup.php:314
 #: application/views/interface_assets/header.php:702
 #: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
-msgstr ""
+msgstr "Aktiv loggbok"
 
 #: application/controllers/Stationsetup.php:321
 #: application/views/stationsetup/stationsetup.php:70
@@ -3986,33 +3995,35 @@ msgid ""
 "Are you sure you want to delete the station logbook %s? You must re-link any "
 "locations linked here to another logbook."
 msgstr ""
+"Er du sikker på at du vil slette stasjonsloggboken %s? Du må koble alle "
+"steder som er koblet hit, til en annen loggbok."
 
 #: application/controllers/Stationsetup.php:329
 #: application/views/stationsetup/stationsetup.php:8
 #: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
-msgstr ""
+msgstr "Rediger besøkslenke"
 
 #: application/controllers/Stationsetup.php:331
 #: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
-msgstr ""
+msgstr "Vis offentlig side for loggbok: "
 
 #: application/controllers/Stationsetup.php:332
 #: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
-msgstr ""
+msgstr "Er du sikker på at du vil slette den offentlige URL-navnet?"
 
 #: application/controllers/Stationsetup.php:332
 #: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
-msgstr ""
+msgstr "Slett offentlig URL-navn"
 
 #: application/controllers/Stationsetup.php:333
 #: application/views/stationsetup/stationsetup.php:5
 #: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
-msgstr ""
+msgstr "Rediger alternativer for eksportkart"
 
 #: application/controllers/Stationsetup.php:417
 #: application/views/stationsetup/stationsetup.php:190
@@ -4020,16 +4031,17 @@ msgstr ""
 msgid ""
 "Are you sure you want to make the station profile %s the active station?"
 msgstr ""
+"Er du sikker på at du vil gjøre stasjonsprofilen %s til den aktive profilen?"
 
 #: application/controllers/Stationsetup.php:417
 #: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
-msgstr ""
+msgstr "Sett som aktiv"
 
 #: application/controllers/Stationsetup.php:419
 #: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
-msgstr ""
+msgstr "Aktiv stasjon"
 
 #: application/controllers/Stationsetup.php:422
 #: application/views/interface_assets/header.php:138
@@ -4046,19 +4058,19 @@ msgstr ""
 #: application/views/visitor/punchcard.php:148
 msgid "QSO"
 msgid_plural "QSOs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "QSO"
+msgstr[1] "QSOer"
 
 #: application/controllers/Stationsetup.php:431
 #: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
-msgstr ""
+msgstr "Er du sikker på at du vil slette alle QSO-er i denne stasjonsprofilen?"
 
 #: application/controllers/Stationsetup.php:431
 #: application/views/stationsetup/stationsetup.php:171
 #: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
-msgstr ""
+msgstr "Tøm logg"
 
 #: application/controllers/Stationsetup.php:435
 #: application/models/Labeldesigner_model.php:74
@@ -4066,7 +4078,7 @@ msgstr ""
 #: application/views/stationsetup/stationsetup.php:164
 #: application/views/stationsetup/stationsetup.php:204
 msgid "Copy"
-msgstr ""
+msgstr "Kopier"
 
 #: application/controllers/Stationsetup.php:440
 #: application/views/stationsetup/stationsetup.php:231
@@ -4075,6 +4087,8 @@ msgid ""
 "Are you sure you want delete station profile '%s'? This will delete all QSOs "
 "within this station profile."
 msgstr ""
+"Er du sikker på at du vil slette stasjonsprofilen '%s'? Dette vil slette "
+"alle QSO-er i denne stasjonsprofilen."
 
 #: application/controllers/Stationsetup.php:447
 #: application/views/qso/edit_ajax.php:220
@@ -4087,109 +4101,109 @@ msgstr "Velg et alternativ"
 
 #: application/controllers/Stationsetup.php:530
 msgid "Edit Export Map options"
-msgstr ""
+msgstr "Rediger alternativer for eksportkart"
 
 #: application/controllers/Stationsetup.php:561
 msgid "Station location list"
-msgstr ""
+msgstr "Liste over stasjonsposisjoner"
 
 #: application/controllers/Statistics.php:21
 #: application/views/contesting/logger/components/statistics.php:4
 #: application/views/interface_assets/header.php:164
 msgid "Statistics"
-msgstr ""
+msgstr "Statistikk"
 
 #: application/controllers/Statistics.php:307
 #: application/views/interface_assets/header.php:168
 #: application/views/statistics/qsltable.php:75
 msgid "QSL Statistics"
-msgstr ""
+msgstr "QSL-statistikk"
 
 #: application/controllers/Statistics.php:325
 #: application/views/interface_assets/header.php:166
 #: application/views/statistics/antennaanalytics.php:10
 msgid "Antenna Analytics"
-msgstr ""
+msgstr "Antenneanalyse"
 
 #: application/controllers/Statistics.php:399
 msgid "Satellite QSOs"
-msgstr ""
+msgstr "Satellitt-QSO-er"
 
 #: application/controllers/Statistics.php:416
 #: application/views/interface_assets/header.php:192
 msgid "EME Initials"
-msgstr ""
+msgstr "EME-initialer"
 
 #: application/controllers/Themes.php:26
 #: application/views/interface_assets/header.php:367
 #: application/views/interface_assets/header.php:463
 #: application/views/interface_assets/header.php:465
 msgid "Themes"
-msgstr ""
+msgstr "Temaer"
 
 #: application/controllers/Themes.php:45
 msgid "Create Theme"
-msgstr ""
+msgstr "Opprett tema"
 
 #: application/controllers/Themes.php:64
 msgid "Edit Theme"
-msgstr ""
+msgstr "Rediger tema"
 
 #: application/controllers/Timeline.php:14
 #: application/views/interface_assets/header.php:184
 #: application/views/timeline/index.php:2
 msgid "Timeline"
-msgstr ""
+msgstr "Tidslinje"
 
 #: application/controllers/Timeplotter.php:16
 #: application/views/interface_assets/header.php:188
 #: application/views/timeplotter/index.php:10
 msgid "Timeplotter"
-msgstr ""
+msgstr "Tidsplotter"
 
 #: application/controllers/Update.php:30
 msgid "Updates"
-msgstr ""
+msgstr "Oppdateringer"
 
 #: application/controllers/Update.php:73
 msgid "Preparing DXCC-Entries: "
-msgstr ""
+msgstr "Forbereder DXCC-oppføringer: "
 
 #: application/controllers/Update.php:137
 msgid "Preparing DXCC Exceptions: "
-msgstr ""
+msgstr "Forbereder DXCC-unntak: "
 
 #: application/controllers/Update.php:187
 msgid "Preparing DXCC Prefixes: "
-msgstr ""
+msgstr "Forbereder DXCC-prefikser: "
 
 #: application/controllers/Update.php:294
 msgid "DONE"
-msgstr ""
+msgstr "FERDIG"
 
 #: application/controllers/Update.php:367
 msgid "Updating..."
-msgstr ""
+msgstr "Oppdaterer..."
 
 #: application/controllers/Update.php:370
 msgid "Dxcc Entities:"
-msgstr ""
+msgstr "Dxcc-entiteter:"
 
 #: application/controllers/Update.php:371
 msgid "Dxcc Exceptions:"
-msgstr ""
+msgstr "Dxcc-unntak:"
 
 #: application/controllers/Update.php:372
 msgid "Dxcc Prefixes:"
-msgstr ""
+msgstr "Dxcc-prefikser:"
 
 #: application/controllers/Update.php:405
 msgid "SCP Update complete. Result: "
-msgstr ""
+msgstr "SCP-oppdatering fullført. Resultat: "
 
 #: application/controllers/Update.php:407
 msgid "SCP Update failed. Result: "
-msgstr ""
+msgstr "SCP-oppdatering mislyktes. Resultat: "
 
 #: application/controllers/Update.php:431
 msgid "LoTW Users Update complete. Result: "
@@ -23137,7 +23151,7 @@ msgid "QSOs per degree of azimuth"
 msgstr ""
 
 #: application/views/statistics/antennaanalytics.php:102
-#, php-format
+#, no-php-format
 msgid "25 / 50 / 75 % of peak"
 msgstr ""
 

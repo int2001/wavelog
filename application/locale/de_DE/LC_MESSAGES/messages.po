@@ -11,7 +11,7 @@
 # Kim - DG9VH <kim.huebel@gmail.com>, 2024, 2025.
 # Fabian Berg <80885850+HB9HIL@users.noreply.github.com>, 2024.
 # Rasmus <DL4BS@users.noreply.translate.wavelog.org>, 2024.
-# Fabian Berg <fabian.berg@hb9hil.org>, 2024, 2025, 2026.
+# Fabian Berg <fabian.berg@hb9hil.org>, 2024, 2025, 2026, 2027.
 # "Francisco (F4VSE)" <kikosgc@users.noreply.github.com>, 2024.
 # "Stefan (DB4SCW)" <dev@db4scw.de>, 2024, 2025, 2026.
 # "Joerg (DJ7NT)" <joerg+kennungen.github@dorgeist.com>, 2024, 2026.
@@ -26,9 +26,9 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 18:03+0000\n"
-"PO-Revision-Date: 2026-12-30 13:59+0000\n"
-"Last-Translator: Fabian Franz BSc <franz.fabian.94@gmail.com>\n"
+"POT-Creation-Date: 2027-01-01 19:07+0000\n"
+"PO-Revision-Date: 2027-01-01 19:02+0000\n"
+"Last-Translator: Fabian Berg <fabian.berg@hb9hil.org>\n"
 "Language-Team: German <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/de/>\n"
 "Language: de_DE\n"
@@ -5528,7 +5528,7 @@ msgstr "Echtzeit-Upload deaktiviert"
 
 #: application/models/Logbook_model.php:1692
 msgid "You are not allowed to edit this QSO"
-msgstr ""
+msgstr "Du darfst dieses QSO nicht bearbeiten"
 
 #: application/models/Logbook_model.php:1702
 msgid "Station ID not allowed"
@@ -24154,7 +24154,7 @@ msgid "QSOs per degree of azimuth"
 msgstr "QSOs pro Grad Azimuth"
 
 #: application/views/statistics/antennaanalytics.php:102
-#, php-format
+#, no-php-format
 msgid "25 / 50 / 75 % of peak"
 msgstr "27 / 50 / 75% des Maximums"
 
@@ -24569,6 +24569,8 @@ msgid ""
 "You are a member of a clubstation. Only an administrator can change your "
 "callsign."
 msgstr ""
+"Du bist Mitglied einer Clubstation. Nur ein Administrator kann dein "
+"Rufzeichen ändern."
 
 #: application/views/user/edit.php:216
 msgid "Wavelog Preferences"
