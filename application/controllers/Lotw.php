@@ -80,17 +80,15 @@ class Lotw extends CI_Controller {
 		$this->load->view('interface_assets/footer');
 	}
 
-	/*
-	|--------------------------------------------------------------------------
-	| Function: cert_upload
-	|--------------------------------------------------------------------------
-	|
-	| Nothing fancy just shows the cert_upload form for uploading p12 files
-	|
-	*/
+	/**
+	 * Shows the form for uploading a Logbook of the World .p12 certificate file.
+	 * Requires user level 2 and, on club stations, officer level 9.
+	 *
+	 * @return void Outputs the upload_cert view; redirects to dashboard if not authorized
+	 */
 	public function cert_upload() {
 		$this->load->model('dxcc');
-		if(!$this->user_model->authorize(2)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 
 		// Load DXCC Countrys List
 		$data['dxcc_list'] = $this->dxcc->list();
@@ -104,17 +102,15 @@ class Lotw extends CI_Controller {
 		$this->load->view('interface_assets/footer');
 	}
 
-	/*
-	|--------------------------------------------------------------------------
-	| Function: do_cert_upload
-	|--------------------------------------------------------------------------
-	|
-	| do_cert_upload is called from cert_upload form submit and handles uploading
-	| and processing of p12 files and storing the data into mysql
-	|
-	*/
+	/**
+	 * Handles the submitted .p12 certificate file: validates the upload, extracts the
+	 * certificate data and stores or updates it in the database.
+	 * Requires user level 2 and, on club stations, officer level 9.
+	 *
+	 * @return void Redirects to lotw/cert_upload on invalid input, to lotw on success
+	 */
 	public function do_cert_upload() {
-		if(!$this->user_model->authorize(2)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 
 		// Process the p12 directly from the PHP upload temp file - nothing is stored inside the webroot
 		$file = $_FILES['userfile'] ?? null;
@@ -375,16 +371,16 @@ class Lotw extends CI_Controller {
 		echo $this->lotw_download($sync_user_id);
 	}
 
-	/*
-	|--------------------------------------------------------------------------
-	| Function: delete_cert
-	|--------------------------------------------------------------------------
-	|
-	| Deletes LoTW certificate from the MySQL table
-	|
-	*/
+	/**
+	 * Deletes a LoTW certificate from the database (scoped to the logged-in user).
+	 * Requires user level 2 and, on club stations, officer level 9.
+	 *
+	 * @param int $cert_id lotw_cert_id of the certificate to delete
+	 *
+	 * @return void Redirects to lotw
+	 */
     public function delete_cert($cert_id) {
-		if(!$this->user_model->authorize(2)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 
     	$this->load->model('Lotw_model');
 
