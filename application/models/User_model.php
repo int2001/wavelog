@@ -361,6 +361,22 @@ class User_Model extends CI_Model {
 		}
 	}
 
+	/**
+	 * Whether the current user may not change the callsign of an account.
+	 *
+	 * The account callsign decides which QSOs of a clubstation belong to a
+	 * member, so only admins may change it for club members.
+	 *
+	 * @param int $user_id
+	 *
+	 * @return bool
+	 */
+	function callsign_locked($user_id) {
+		return $this->config->item('special_callsign')
+			&& $this->session->userdata('user_type') != 99
+			&& !empty($this->get_clubstations($user_id));
+	}
+
 	// FUNCTION: bool edit()
 	// Edit a user
 	function edit($fields) {
@@ -404,6 +420,10 @@ class User_Model extends CI_Model {
 					'user_language' => xss_clean($fields['user_language']),
 					'winkey' => xss_clean($fields['user_winkey']),
 				);
+
+				if ($this->callsign_locked($fields['id'])) {
+					unset($data['user_callsign']);
+				}
 
 				// Hard limit safety check for last (recent) QSO count settings
 				$dashboard_last_qso_count = xss_clean($fields['user_dashboard_last_qso_count']);
@@ -728,6 +748,11 @@ class User_Model extends CI_Model {
 
 		if($this->session->userdata('user_id'))
 		{
+			if (!$this->_refresh_impersonation()) {
+				$this->clear_session();
+				return 0;
+			}
+
 			$user_id = $this->session->userdata('user_id');
 			$user_type = $this->session->userdata('user_type');
 			$src_user_type = $this->session->userdata('cd_src_user_type');
@@ -763,6 +788,30 @@ class User_Model extends CI_Model {
 		} else {
 			return 0;
 		}
+	}
+
+	/**
+	 * Re-check the rights behind an impersonated session, they may have been
+	 * changed or withdrawn since the switch. Updates the club permission level.
+	 *
+	 * @return bool false if the source user may no longer impersonate this account
+	 */
+	private function _refresh_impersonation() {
+		$source_uid = $this->session->userdata('source_uid');
+		if (empty($source_uid) || $this->is_admin($source_uid)) {
+			return true;
+		}
+
+		// Only admins may impersonate regular users
+		if ($this->session->userdata('clubstation') != 1) {
+			return false;
+		}
+
+		$this->load->model('club_model');
+		$p_level = (int) $this->club_model->get_permission_noui($this->session->userdata('user_id'), $source_uid);
+		$this->session->set_userdata('cd_p_level', $p_level);
+
+		return $p_level >= 3;
 	}
 
 	/**
