@@ -144,7 +144,7 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
 				   	  if ($stations !== FALSE) {
                       foreach ($stations->result() as $stationrow) {
                 ?>
-                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo $stationrow->station_profile_name; ?></option>
+                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo html_escape($stationrow->station_profile_name); ?></option>
                 <?php } } ?>
               </select>
             </div>
@@ -407,7 +407,7 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
 				   if ($stations !== FALSE) {
                       foreach ($stations->result() as $stationrow) {
                 ?>
-                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo $stationrow->station_profile_name; ?></option>
+                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo html_escape($stationrow->station_profile_name); ?></option>
                 <?php } ?>
               </select>
             </div>
@@ -458,7 +458,7 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
             <?php if (clubaccess_check(9)) { ?>
             <div class="mb-3">
               <label for="operator_callsign"><?= __("Operator Callsign"); ?></label>
-              <input type="text" class="form-control" id="operator_callsign" name="operator_callsign" value="<?php if ($this->session->userdata('operator_callsign')) { echo $this->session->userdata('operator_callsign'); } ?>" />
+              <input type="text" class="form-control" id="operator_callsign" name="operator_callsign" value="<?php if ($this->session->userdata('operator_callsign')) { echo html_escape($this->session->userdata('operator_callsign')); } ?>" />
             </div>
             <?php } ?>
 
@@ -930,6 +930,6 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
 <?php $this->load->view('qso/components/fav_modal'); ?>
 
 <script>
-	var station_callsign = "<?php echo $station_callsign; ?>";
+	var station_callsign = <?php echo js_escape($station_callsign); ?>;
   window.radioWorkerTopics = <?php echo json_encode($radio_worker_topics ?? []); ?>;
 </script>

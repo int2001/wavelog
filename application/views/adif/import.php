@@ -108,7 +108,7 @@
 									<?php if ($station_profile !== FALSE) {
 									foreach ($station_profile->result() as $station) { ?>
 										<option value="<?php echo $station->station_id; ?>"<?php if ($station->station_id == $active_station_id) { echo " selected =\"selected\""; } ?>>
-										<?= __("Callsign") . ": " ?><?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)</option>
+										<?= __("Callsign") . ": " ?><?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)</option>
 									<?php } } ?>
 								</select>
 
@@ -131,7 +131,7 @@
 								if ($this->config->item('special_callsign') && (!empty($club_operators))) {
 									$show_operator_question = false; ?>
 									<div class="small form-text text-muted"><?= __("Type in the operators callsign of the imported QSOs. Leave empty to use the operator callsign in the ADIF file.") ?></div>
-									<input type="text"  name="club_operator" class="form-control mb-2 me-sm-2" value="<?php echo ($this->session->userdata('cd_src_call') ?? ''); ?>">
+									<input type="text"  name="club_operator" class="form-control mb-2 me-sm-2" value="<?php echo html_escape($this->session->userdata('cd_src_call') ?? ''); ?>">
 								<?php } ?>
 							</div>
 						</div>
@@ -282,7 +282,7 @@
 												<?php if ($station->station_id == $this->stations->find_active()) {
 													echo " selected =\"selected\"";
 												} ?>>
-												<?= __("Callsign") . ": " ?><?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)
+												<?= __("Callsign") . ": " ?><?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)
 											</option>
 										<?php } } ?>
 									</select>

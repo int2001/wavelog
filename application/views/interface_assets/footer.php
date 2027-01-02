@@ -16,14 +16,14 @@
         measurement_base = '<?php echo $this->config->item('measurement_base'); ?>';
     <?php }
     else { ?>
-        measurement_base = '<?php echo $this->session->userdata('user_measurement_base'); ?>';
+        measurement_base = <?php echo js_escape($this->session->userdata('user_measurement_base')); ?>;
     <?php }
     ?>
 
     var icon_dot_url = "<?php echo $this->paths->cache_buster('/assets/images/dot.png');?>";
 
     // get the user_callsign from session
-    var my_call = "<?php echo $this->session->userdata('user_callsign'); ?>".toUpperCase();
+    var my_call = <?php echo js_escape($this->session->userdata('user_callsign') ?? ''); ?>.toUpperCase();
 
     /*
     General Language
@@ -172,6 +172,7 @@
 <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/darkmodehelpers.js'); ?>"></script>
 <script src="<?php echo $this->paths->cache_buster('/assets/js/bootstrapdialog/js/bootstrap-dialog.min.js'); ?>"></script>
 <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/easyprint.js'); ?>"></script>
+<script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/sections/html_helpers.js'); ?>"></script>
 <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/sections/common.js'); ?>"></script>
 <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/sections/eqslcharcounter.js'); ?>"></script>
 <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/sections/version_dialog.js'); ?>"></script>
@@ -256,7 +257,7 @@ if($this->session->userdata('user_id') != null) {
     $user_type = $this->session->userdata('user_type'); ?>
 
     // JS variable which is used in operator.js
-    let sc_account_call = '<?php echo $account_call; ?>'
+    let sc_account_call = <?php echo js_escape($account_call ?? ''); ?>
 
 	<?php
     if ($this->uri->segment(1) == "dashboard" && $op_call == $account_call && $user_type != '99') { ?>
@@ -1163,7 +1164,7 @@ mymap.on('mousemove', onQsoMapMove);
      url: base_url + 'index.php/logbook/qralatlngjson',
      type: 'post',
      data: {
-        qra: "<?=$active_station_info->station_gridsquare; ?>",
+        qra: <?= js_escape($active_station_info->station_gridsquare ?? ''); ?>,
      },
      success: function(data) {
         result = JSON.parse(data);

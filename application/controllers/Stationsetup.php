@@ -246,6 +246,12 @@ class Stationsetup extends CI_Controller {
 		$name = $this->input->post('name', true);
 		$id = $this->input->post('id', true);
 
+		// Same rule as in the form
+		if (!preg_match('/^[a-zA-Z0-9-]+$/D', $name ?? '')) {
+			echo json_encode(['success' => 0, 'flashdata' => __("Invalid characters entered in link! Enter only the slug.")]);
+			return;
+		}
+
 		$this->load->model('stationsetup_model');
 		$result = $this->stationsetup_model->is_public_slug_available($name);
 		if (!($result)) {
@@ -283,6 +289,8 @@ class Stationsetup extends CI_Controller {
 		$hres=[];
 		$result = $this->logbooks_model->show_all()->result();
 		foreach ($result as $entry) {
+			$entry->logbook_name = html_escape($entry->logbook_name);
+			$entry->public_slug = html_escape($entry->public_slug);
 			$single=(Object)[];
 			$single->logbook_id = '<span class="badge bg-info">'.$entry->logbook_id.'</span>';
 			$single->logbook_name = $this->lbname2html($entry->logbook_id, $entry->logbook_name);
@@ -352,6 +360,9 @@ class Stationsetup extends CI_Controller {
 
 		$hres=[];
 		foreach ($result as $entry) {
+			$entry->station_profile_name = html_escape($entry->station_profile_name);
+			$entry->station_callsign = html_escape($entry->station_callsign);
+			$entry->station_gridsquare = html_escape($entry->station_gridsquare);
 			$single=(Object)[];
 			$single->station_id = $this->stationid2html($entry->station_id);
 			$single->station_name = $entry->station_profile_name;

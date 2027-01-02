@@ -82,7 +82,7 @@
 
                     <tr>
                         <th scope="row"><?= __("Callsign"); ?></th>
-                        <td><b class="callsign"><?php echo html_escape(strtoupper($row->COL_CALL)); ?></b> <a target="_blank" href="https://www.qrz.com/db/<?php echo html_escape(strtoupper($row->COL_CALL)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/qrz.png" alt="Lookup <?php echo html_escape(strtoupper($row->COL_CALL)); ?> on QRZ.com"></a> <a target="_blank" href="https://www.hamqth.com/<?php echo html_escape(strtoupper($row->COL_CALL)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/hamqth.png" alt="Lookup <?php echo html_escape(strtoupper($row->COL_CALL)); ?> on HamQTH"></a> <a target="_blank" href="https://www.eqsl.cc/Member.cfm?<?php echo html_escape(strtoupper($row->COL_CALL)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/eqsl.png" alt="Lookup <?php echo html_escape(strtoupper($row->COL_CALL)); ?> on eQSL.cc"></a> <a target="_blank" href="https://clublog.org/logsearch.php?log=<?php echo html_escape(strtoupper($row->COL_CALL)); ?>&call=<?php echo strtoupper($row->station_callsign); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/clublog.png" alt="Clublog Log Search"></a>
+                        <td><b class="callsign"><?php echo html_escape(strtoupper($row->COL_CALL)); ?></b> <a target="_blank" href="https://www.qrz.com/db/<?php echo html_escape(strtoupper($row->COL_CALL)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/qrz.png" alt="Lookup <?php echo html_escape(strtoupper($row->COL_CALL)); ?> on QRZ.com"></a> <a target="_blank" href="https://www.hamqth.com/<?php echo html_escape(strtoupper($row->COL_CALL)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/hamqth.png" alt="Lookup <?php echo html_escape(strtoupper($row->COL_CALL)); ?> on HamQTH"></a> <a target="_blank" href="https://www.eqsl.cc/Member.cfm?<?php echo html_escape(strtoupper($row->COL_CALL)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/eqsl.png" alt="Lookup <?php echo html_escape(strtoupper($row->COL_CALL)); ?> on eQSL.cc"></a> <a target="_blank" href="https://clublog.org/logsearch.php?log=<?php echo html_escape(strtoupper($row->COL_CALL)); ?>&call=<?php echo html_escape(strtoupper($row->station_callsign)); ?>"><img width="16" height="16" src="<?php echo base_url(); ?>images/icons/clublog.png" alt="Clublog Log Search"></a>
                         <?php if (!empty($contacts_note_id) && $this->session->userdata('user_show_notes')==1) { ?>
                             <a href="<?php echo base_url(); ?>index.php/notes/view/<?php echo $contacts_note_id; ?>" target="_blank" title="<?= __("View note for this callsign"); ?>" style="margin-left:2px;vertical-align:middle;">
                                 <i class="fa fa-sticky-note text-info" style="font-size:16px;vertical-align:middle;"></i>
@@ -619,23 +619,23 @@
             <table width="100%" aria-label="<?= __("Station") . ' ' . __("Details"); ?>">
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("Callsign"); ?></th>
-                        <td class="callsign"><?php echo strtoupper($row->station_callsign); ?></td>
+                        <td class="callsign"><?php echo html_escape(strtoupper($row->station_callsign)); ?></td>
                     </tr>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("Name"); ?></th>
-                        <td><?php echo $row->station_profile_name; ?></td>
+                        <td><?php echo html_escape($row->station_profile_name); ?></td>
                     </tr>
                     <?php if (!empty($row->station_gridsquare)) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("Gridsquare"); ?></th>
-                        <td><?php echo $row->station_gridsquare; ?></td>
+                        <td><?php echo html_escape($row->station_gridsquare); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_city) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("City"); ?></th>
-                        <td><?php echo $row->station_city; ?></td>
+                        <td><?php echo html_escape($row->station_city); ?></td>
                     </tr>
                     <?php } ?>
 
@@ -670,40 +670,40 @@
                     <?php if($row->station_iota) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("IOTA Reference"); ?></th>
-                        <td><?php echo $row->station_iota; ?></td>
+                        <td><?php echo html_escape($row->station_iota); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_sota) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("SOTA Reference"); ?></th>
-                        <td><?php echo $row->station_sota; ?></td>
+                        <td><?php echo html_escape($row->station_sota); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_wwff) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("WWFF Reference"); ?></th>
-                        <td><?php echo $row->station_wwff; ?></td>
+                        <td><?php echo html_escape($row->station_wwff); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_pota) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("POTA Reference(s)"); ?></th>
-                        <td><?php echo $row->station_pota; ?></td>
+                        <td><?php echo html_escape($row->station_pota); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_sig) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("SIG"); ?></th>
-                        <td><?php echo $row->station_sig; ?></td>
+                        <td><?php echo html_escape($row->station_sig); ?></td>
                     </tr>
 
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("SIG Info"); ?></th>
-                        <td><?php echo $row->station_sig_info; ?></td>
+                        <td><?php echo html_escape($row->station_sig_info); ?></td>
                     </tr>
                     <?php } ?>
             </table>

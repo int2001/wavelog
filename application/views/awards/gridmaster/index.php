@@ -59,11 +59,11 @@
 </div>
 <script>var gridsquaremap = true;
 var type = "worked";
-var dxcc = '<?php echo $dxcc; ?>';
+var dxcc = <?php echo js_escape($dxcc); ?>;
 <?php
     echo 'var jslayer ="' . $layer .'";';
     echo "var jsattribution ='" . $attribution . "';";
-    echo "var homegrid ='" . strtoupper($homegrid[0]) . "';";
+    echo "var homegrid =" . js_escape(strtoupper($homegrid[0])) . ";";
 
     echo 'var gridsquares_gridsquares = "' . $gridsquares_gridsquares . '";';
     echo 'var gridsquares_gridsquares_worked = "' . $gridsquares_gridsquares_worked . '";';
